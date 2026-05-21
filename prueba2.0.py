@@ -1,0 +1,1 @@
+print("hola mundo voy a ser el mejor programador")
